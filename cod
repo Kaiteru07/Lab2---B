@@ -1,0 +1,5 @@
+from math import *
+for x in range(10, 90, 5):
+    x = x/100
+    y = (2 ** asinh(x)) + (log(x, 2))
+    print(x, y)
